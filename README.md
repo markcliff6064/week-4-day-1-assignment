@@ -77,7 +77,5 @@ week-4-day-1-assignment/
 - Reusing one component inside another component.
 - Basic CSS Grid and responsive styling.
 
-## Notes
-
-- The star rating is display-only. The interactive bonus challenge using `useState` has not been added, so the main assignment stays focused on today's topic.
-- Product and profile images are loaded from external image services, so an internet connection is needed to see them.
+##Author
+Mark Mukami
