@@ -1,0 +1,223 @@
+/* Basic page styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f5f6f8;
+}
+
+.page-container {
+  width: min(1100px, 92%);
+  margin: 30px auto;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+.intro {
+  color: #666;
+}
+
+/* Navigation bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 4%;
+  color: white;
+  background: #202b3c;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Sections and simple layout grids */
+.section {
+  margin-top: 40px;
+}
+
+.demo-grid, .product-grid, .team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.demo-box, .profile-card, .product-card, .member-card {
+  padding: 18px;
+  background: white;
+  border: 1px solid #e1e4e8;
+  border-radius: 10px;
+}
+
+.demo-box h3 {
+  margin-bottom: 14px;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.profile-card p {
+  margin: 6px 0;
+}
+
+.profile-avatar, .member-avatar {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.star-rating {
+  color: #e5a000;
+  font-size: 22px;
+  letter-spacing: 2px;
+  margin: 8px 0;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.price-tag {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.discounted-price, .discount-text {
+  color: #d62828;
+}
+
+.old-price {
+  color: #777;
+  text-decoration: line-through;
+}
+
+/* AlertBox colours change depending on its type prop. */
+.alert-box {
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.alert-box p {
+  margin-bottom: 0;
+}
+
+.alert-box.success {
+  background: #d9f5df;
+}
+
+.alert-box.warning {
+  background: #fff0bd;
+}
+
+.alert-box.error {
+  background: #ffdada;
+}
+
+/* Product cards */
+.product-card {
+  overflow: hidden;
+  padding: 0;
+}
+
+.product-image-container {
+  position: relative;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 16px;
+}
+
+.product-info h3 {
+  margin-bottom: 8px;
+}
+
+.product-info button {
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  background: #176b45;
+  cursor: pointer;
+}
+
+.product-info button:disabled {
+  color: #555;
+  background: #d4d4d4;
+  cursor: not-allowed;
+}
+
+/* Grey out the image when the product is unavailable. */
+.out-of-stock .product-image {
+  filter: grayscale(100%);
+  opacity: 0.65;
+}
+
+.stock-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 7px 10px;
+  color: white;
+  background: #bd2828;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+/* Team cards */
+.member-card {
+  text-align: center;
+}
+
+.member-avatar {
+  width: 90px;
+  height: 90px;
+}
+
+.member-role {
+  color: #176b45;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+  }
+}
