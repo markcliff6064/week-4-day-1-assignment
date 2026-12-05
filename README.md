@@ -10,17 +10,17 @@ A beginner-friendly React project built with Vite. It practices creating compone
 - `PriceTag` - displays a price and an optional discount.
 - `AlertBox` - displays success, warning, or error messages.
 - `NavBar` - displays a brand name and navigation links.
-
+![Basic components](https://github.com/markcliff6064/week-4-day-1-assignment/blob/57137c033291c1354732139d4a9d0eb418b6a2d3/profilecard.png)
 ### Task 2: Product cards
 - `ProductCard` displays a product image, name, price, and rating.
 - Available products have an active **Add to Cart** button.
 - Unavailable products have a greyed-out image, an **Out of Stock** badge, and a disabled button.
-
+![Product cards](https://github.com/markcliff6064/week-4-day-1-assignment/blob/57137c033291c1354732139d4a9d0eb418b6a2d3/productcards.png)
 ### Task 3: Team page
 - `TeamPage` receives an array of team members.
 - It uses `map()` to create a `MemberCard` for each person.
 - The page displays the total number of team members.
-
+![Team page](https://github.com/markcliff6064/week-4-day-1-assignment/blob/57137c033291c1354732139d4a9d0eb418b6a2d3/teammembers.png)
 ## Requirements
 
 Install Node.js (which includes npm).
